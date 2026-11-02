@@ -1,14 +1,14 @@
 Package: praise-him
-Version: 1.0.0
+Version: 2.0.0
 Architecture: amd64
 Maintainer: com
-Installed-Size: 26213
+Installed-Size: 27391
 Depends: libwebkit2gtk-4.1-0, libgtk-3-0
 Filename: ./praisehim-escritorio-linux-amd64.deb
-Size: 8103022
-MD5sum: 27a2044f788ad305d2183e6fbb4e8c37
-SHA1: cad998caf519f9b41996c6a0a7806af41db98ddf
-SHA256: 8c8a5f496c7f241a3bea5282b3c1fa1dce9b6f5c46b88abeb7ea1d37bca394ca
+Size: 8494930
+MD5sum: 33a6d260408a7087211d3b6bda7b1ab8
+SHA1: d44d185032f165f8d92fad9a1ecb4cd0324d51e5
+SHA256: d4a3d89b97a4eb492551ce9ee8f292b2bc7a64a8927ad9c76d353021e9a3ed90
 Priority: optional
 Description: PraiseHim de escritorio
  (none)
