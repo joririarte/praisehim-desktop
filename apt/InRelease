@@ -4,31 +4,31 @@ Hash: SHA512
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Mon, 02 Nov 2026 17:52:51 +0000
+Date: Mon, 14 Dec 2026 19:37:38 +0000
 Description: PraiseHim para escritorio
 Label: PraiseHim
 Origin: PraiseHim
 Suite: stable
 MD5Sum:
- b2a5c68fe34902b47e776a06732cb21c              423 Packages
- 089912fc184d34ecfe1c6679e1e4513e              335 Packages.gz
- bd14b86b4c803ff6e94f89874b6dfda2              181 Release
+ 45a1466388eb9041e1823084f7f30995              423 Packages
+ c38303e3edf949fa71ccca383a323e49              337 Packages.gz
+ 71944e20be4d81ec6150558ccf16745f              181 Release
 SHA1:
- b135d0153c9bfa7baeea35d41aec7c579056384f              423 Packages
- ebdf87ce93487d510e15dcf4ee7aee699d289d94              335 Packages.gz
- 8efdf47524d51cddc093bacb22ffe463e1e2cd47              181 Release
+ 30610a4a0f713f404d6dfcf96ba7699149cd29e5              423 Packages
+ 47c90d1ef9ddf29ea1efb27432098cec03f1318a              337 Packages.gz
+ 8d0f83b7383234664788a78f792fe2b69f11cd99              181 Release
 SHA256:
- d29bd0dfaa1f923d43230f0b32d6828ba4bbb8440587d13d1070324abd4b7424              423 Packages
- 792f1c811dd9d9271c4d171dc7c6e9cc74f26786d4172f4e34c52e7ff9909dd8              335 Packages.gz
- 53b1d58129a6c89272141a19e43781c99897b41b4df96079c8a504d4b3b69478              181 Release
+ 0848241f33fbc3340f3019e92d4001ec90f49ca5080134d3cad58a8f55726118              423 Packages
+ 18d29baaac3aec909770012f442b86341d2ec0ac86a83624c3e6cc41df858d01              337 Packages.gz
+ 8ba3ec9ef52244792fdd779b92ba1c4529195112b48afa666df081cab4e9e5a9              181 Release
 SHA512:
- b4c5c44d91fcc4abe8c72816980a2347425b299d49c231264f82c9dce3c81f4095d77a65f76da1dd109ba526ba6934ffffbc4d650bda359bcb946000f9a5371c              423 Packages
- 9e3370cec504a0453b6e4b2f6e6ab51574627598c254fef471fb93ca967c068c989e3d14dd3a15e8d2eaf2fa8f9fb5a934d169bd13ed9ab4e8cb33d462964ff2              335 Packages.gz
- 9b12039c9c70edaa3e42c942917accfd0329fa80751056f56d1b3ac5679ad92c26a456db2bfa936dedcd12cc0f991c5763caeff5fe8477da44030abf725bfb34              181 Release
+ b21b474fa739ad294fa993b6f7bcb44ffb2740621908b887a9458c7f2f554e09b323f4e7988362cf49669fac983fe703d39b7876a7d16f7ce3df6c7e2e095812              423 Packages
+ f871306faf8768c99cabfdc9f9af8eb49058e8cc2c7842658caaf08de492faa8b3e93c17f9aa990462fd5b83410eed40ce7adc449ad9ade60eb63ec340b43bdc              337 Packages.gz
+ 1bd1e6262cb01c43d7dc26a4e3c97457f63c98c946020c9b4a04e0cded72aba62f79dead3bddd30d5fd0926c845ed6e17847464354e7537518e7686713481fc2              181 Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQSuuPJVQUyQ8AiiJsXp+b2FDm/AcgUCaujN8wAKCRDp+b2FDm/A
-cpqOAQDiekJZDSSP0dv3I1lnQJoRFgttNJj76VLJD9I5orXSCwD+Icr/RwlglAw1
-uU37Q5CphJFnuD6CEjEBzocw0QEj3QI=
-=n6Pn
+iHUEARYKAB0WIQSuuPJVQUyQ8AiiJsXp+b2FDm/AcgUCayBFggAKCRDp+b2FDm/A
+ctnAAP4hLgyL6f6hyqV2kNKi3DelMDoQkvK1p33hEVwCQovCtwD/e+ytAURJDvcb
+wgvk4gu9M/Xnt0/+tiLHAYiGJ721ZgY=
+=bCn5
 -----END PGP SIGNATURE-----
